@@ -94,131 +94,131 @@ class EXPCalculator:
 
 class RedShadow(EXPCalculator):
     # Ambushed
-    def calculate_red_shadow_ambushed(EXP_GAINED, self): 
-        EXP_GAINED = self._RED_SHADOW_AMBUSHED *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._RED_SHADOW_AMBUSHED) 
+    def calculate_red_shadow_ambushed(self): 
+        EXP_GAINED = self._RED_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     def get_red_shadow_ambushed_EXP(self):
         return self._RED_SHADOW_AMBUSHED
 
     # Normal
     def calculate_red_shadow_normal(self): 
-        self._RED_SHADOW_NORMAL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._RED_SHADOW_NORMAL) 
+        EXP_GAINED = self._RED_SHADOW_NORMAL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     # Ambushing
     def calculate_red_shadow_ambushing(self): 
-        self._RED_SHADOW_AMBUSHING *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._RED_SHADOW_AMBUSHING) 
+        EXP_GAINED = self._RED_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
 
 class YellowShadow(EXPCalculator):
     # Ambushed
     def calculate_yellow_shadow_ambushed(self): 
-        self._YELLOW_SHADOW_AMBUSHED *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._YELLOW_SHADOW_AMBUSHED) 
+        EXP_GAINED = self._YELLOW_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     # Normal
     def calculate_yellow_shadow_normal(self): 
-        self._YELLOW_SHADOW_NORMAL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._YELLOW_SHADOW_NORMAL) 
+        EXP_GAINED = self._YELLOW_SHADOW_NORMAL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     # Ambushing
     def calculate_yellow_shadow_ambushing(self): 
-        self._YELLOW_SHADOW_AMBUSHING *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._YELLOW_SHADOW_AMBUSHING) 
+        EXP_GAINED = self._YELLOW_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
 
 class BlueShadow(EXPCalculator):
     # Ambushed
     def calculate_blue_shadow_ambushed(self): 
-        self._BLUE_SHADOW_AMBUSHED *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._BLUE_SHADOW_AMBUSHED) 
+        EXP_GAINED = self._BLUE_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Normal
     def calculate_blue_shadow_normal(self): 
-        self._BLUE_SHADOW_NORMAL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._BLUE_SHADOW_NORMAL) 
+        EXP_GAINED = self._BLUE_SHADOW_NORMAL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Ambushing
     def calculate_blue_shadow_ambushing(self): 
-        self._BLUE_SHADOW_AMBUSHING *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._BLUE_SHADOW_AMBUSHING) 
+        EXP_GAINED = self._BLUE_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
 
 class AllOutAttackOptions(EXPCalculator):
     # Red Shadow All-Out Attack
     def calculate_red_shadow_all_out_attack(self):
-        self._RED_SHADOW_ALL_OUT_ATTACK *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._RED_SHADOW_ALL_OUT_ATTACK) 
+        EXP_GAINED = self._RED_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Yellow Shadow All-Out Attack
     def calculate_yellow_shadow_all_out_attack(self): 
-        self._YELLOW_SHADOW_ALL_OUT_ATTACK *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._YELLOW_SHADOW_ALL_OUT_ATTACK) 
+        EXP_GAINED = self._YELLOW_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     def calculate_blue_shadow_all_out_attack(self): 
         # Blue Shadow All-Out Attack
-        self._BLUE_SHADOW_ALL_OUT_ATTACK *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._BLUE_SHADOW_ALL_OUT_ATTACK) 
+        EXP_GAINED = self._BLUE_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     
 class PersonaSkill(EXPCalculator):
     # Severe
     def calculate_severe_persona_skill(self): 
-        self._SEVERE_PERSONA_SKILL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._SEVERE_PERSONA_SKILL) 
+        EXP_GAINED = self._SEVERE_PERSONA_SKILL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Heavy
     def calculate_heavy_persona_skill(self): 
-        self._HEAVY_PERSONA_SKILL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._HEAVY_PERSONA_SKILL) 
+        EXP_GAINED = self._HEAVY_PERSONA_SKILL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Medium
     def calculate_medium_persona_skill(self): 
-        self._MEDIUM_PERSONA_SKILL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._MEDIUM_PERSONA_SKILL) 
+        EXP_GAINED = self._MEDIUM_PERSONA_SKILL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Light 
     def calculate_light_persona_skill(self): 
-        self._LIGHT_PERSONA_SKILL *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._LIGHT_PERSONA_SKILL) 
+        EXP_GAINED = self._LIGHT_PERSONA_SKILL * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
 
 class MiniBoss(EXPCalculator):
     # Mini Boss
     def calculate_mini_boss(self):
-        self._MINI_BOSS *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._MINI_BOSS) 
+        EXP_GAINED = self._MINI_BOSS * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     
 class Boss(EXPCalculator):
     # Boss
     def calculate_boss(self):
-        self._BOSS *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._BOSS) 
+        EXP_GAINED = self._BOSS * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
     
 class BattleOptions(EXPCalculator):
     # Attack
-    def calculate_attack(self):
-        self._ATTACK *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._ATTACK) 
+    def calculate_attack( self):
+        EXP_GAINED = self._ATTACK * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Gun
     def calculate_gun(self):
-        self._GUN *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._GUN) 
+        EXP_GAINED = self._GUN * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Item
     def calculate_item(self):
-        self._ITEM *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._ITEM) 
+        EXP_GAINED = self._ITEM * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Guard
     def calculate_guard(self):
-        self._GUARD *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._GUARD) 
+        EXP_GAINED = self._GUARD * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
     # Tactics
     def calculate_tactics(self):
-        self._TACTICS *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._TACTICS) 
+        EXP_GAINED = self._TACTICS * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
 
 class ArcanaBoost(EXPCalculator):
     def calculate_arcana_boost_activity(self):
-        self._ARCANA_BOOST_ACTIVITY *= self._EXP_MULTIPLIER
-        self._EXP_multipliers.append(self._ARCANA_BOOST_ACTIVITY) 
+        EXP_GAINED = self._ARCANA_BOOST_ACTIVITY * self._EXP_MULTIPLIER
+        self._EXP_multipliers.append(EXP_GAINED) 
 
 
 class EXPMenu(RedShadow, YellowShadow, BlueShadow, AllOutAttackOptions, PersonaSkill, MiniBoss, Boss, BattleOptions, ArcanaBoost):
@@ -276,7 +276,7 @@ valid_options = (1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18)
 
 example_phantom_thief = EXPMenu("Aoi", 50, 0, 0, 0)
 
-battle_choice = int(input("Please enter an option choice to accumualate EXP (1-18) (Enter 18 to quit): ")) # get the user inputa
+battle_choice = int(input("Please enter an option choice to accumualate EXP (1-18) (Enter 18 to quit): ")) # get the user input
 while battle_choice in valid_options:
 #gained_EXP_total = 0 # Accumulator variable 
 #exp = input("Enter the base EXP: ")
@@ -286,109 +286,109 @@ while battle_choice in valid_options:
     if battle_choice == valid_options[0]: 
         # Call fuction here
         example_phantom_thief.calculate_red_shadow_ambushed()
-        print(f"\n{example_phantom_thief._name} ambushed a Red Shadow.\n")
+        print(f"{example_phantom_thief._name} ambushed a Red Shadow.")
 
     # 2. Yellow Shadow Ambushed
     elif battle_choice == valid_options[1]: 
         # Call fuction here
         example_phantom_thief.calculate_yellow_shadow_ambushed()
-        print(f"\n{example_phantom_thief._name} ambushed a Yellow Shadow.\n")
+        print(f"{example_phantom_thief._name} ambushed a Yellow Shadow.")
 
     #   3. Blue Shadow Ambushed
     elif battle_choice == valid_options[2]: 
         # Call fuction here
         example_phantom_thief.calculate_blue_shadow_ambushed
-        print(f"\n{example_phantom_thief._name} ambushed a Blue Shadow.\n")
+        print(f"{example_phantom_thief._name} ambushed a Blue Shadow.")
 
 
     #   4. Red Shadow Normal
     elif battle_choice == valid_options[3]: 
         # Call fuction here
         example_phantom_thief.calculate_red_shadow_normal()
-        print(f"\n{example_phantom_thief._name} started a normal encounter with a Red Shadow.\n")
+        print(f"{example_phantom_thief._name} started a normal encounter with a Red Shadow.")
 
 
     # 5. Yellow Shadow Normal
     elif battle_choice == valid_options[4]: 
         # Call fuction here
         example_phantom_thief.calculate_yellow_shadow_normal()
-        print(f"\n{example_phantom_thief._name} started a normal encounter with a Yellow Shadow.\n")
+        print(f"{example_phantom_thief._name} started a normal encounter with a Yellow Shadow.")
 
 
     # 6. Blue Shadow Normal
     elif battle_choice == valid_options[5]: 
         # Call fuction here
         example_phantom_thief.calculate_blue_shadow_normal()
-        print(f"\n{example_phantom_thief._name} started a normal encounter with a Blue Shadow.\n")
+        print(f"{example_phantom_thief._name} started a normal encounter with a Blue Shadow.")
 
 
     # 7. Red Shadow Ambushing
     elif battle_choice == valid_options[6]: 
         # Call function here 
         example_phantom_thief.calculate_red_shadow_ambushing()
-        print(f"\n{example_phantom_thief._name} was ambushed by a Red Shadow.\n")
+        print(f"{example_phantom_thief._name} was ambushed by a Red Shadow.")
 
 
     # 8. Yellow Shadow Ambushing
     elif battle_choice == valid_options[7]: 
         # Call function here 
         example_phantom_thief.calculate_yellow_shadow_ambushing()
-        print(f"\n{example_phantom_thief._name} was ambushed by a Yellow Shadow.\n")
+        print(f"{example_phantom_thief._name} was ambushed by a Yellow Shadow.")
         
     # 9. Blue Shadow Ambushing
     elif battle_choice == valid_options[8]: 
         # Call function here 
         example_phantom_thief.calculate_blue_shadow_ambushing()
-        print(f"\n{example_phantom_thief._name} was ambushed by a Blue Shadow.\n")
+        print(f"{example_phantom_thief._name} was ambushed by a Blue Shadow.")
 
 
     # 10. Red Shadow All-Out Attack
     elif battle_choice == valid_options[9]: 
         # Call function here 
         example_phantom_thief._RED_SHADOW_ALL_OUT_ATTACK
-        print(f"\n{example_phantom_thief._name} All-Out Attacked a Red Shadow.\n")
+        print(f"{example_phantom_thief._name} All-Out Attacked a Red Shadow.")
 
 
     # 11. Yellow Shadow All-Out Attack
     elif battle_choice == valid_options[10]: 
         # Call function here 
         example_phantom_thief.calculate_yellow_shadow_all_out_attack()
-        print(f"\n{example_phantom_thief._name} All-Out Attacked a Yellow Shadow.\n")
+        print(f"{example_phantom_thief._name} All-Out Attacked a Yellow Shadow.")
 
 
     # 12. Blue Shadow All-Out Attack
     elif battle_choice == valid_options[11]: 
         # Call function here 
         example_phantom_thief.calculate_blue_shadow_all_out_attack()
-        print(f"\n{example_phantom_thief._name} All-Out Attacked a Blue Shadow.\n")
+        print(f"{example_phantom_thief._name} All-Out Attacked a Blue Shadow.")
 
 
     # 13. Severe Persona Skill
     elif battle_choice == valid_options[12]: 
         # Call function here 
         example_phantom_thief.calculate_severe_persona_skill()
-        print(f"\n{example_phantom_thief._name} used a Severe Persona skill.\n")
+        print(f"{example_phantom_thief._name} used a Severe Persona skill.")
 
 
     # 14. Heavy Persona Skill
     elif battle_choice == valid_options[13]: 
         # Call function here 
         example_phantom_thief.calculate_heavy_persona_skill()
-        print(f"\n{example_phantom_thief._name} used a Heavy Persona skill.\n")
+        print(f"{example_phantom_thief._name} used a Heavy Persona skill.")
 
 
     # 15. Medium Persona Skill
     elif battle_choice == valid_options[14]: 
         # Call function here 
         example_phantom_thief.calculate_medium_persona_skill()
-        print(f"\n{example_phantom_thief._name} used a Medium Persona skill.\n")
+        print(f"{example_phantom_thief._name} used a Medium Persona skill.")
 
 
     # 16. Light Persona Skill Used
     elif battle_choice == valid_options[15]: 
         # Call function here 
         example_phantom_thief.calculate_light_persona_skill()
-        print(f"\n{example_phantom_thief._name} used a Light Persona skill.\n")
+        print(f"{example_phantom_thief._name} used a Light Persona skill.")
 
 
     # 17. View Current EXP
