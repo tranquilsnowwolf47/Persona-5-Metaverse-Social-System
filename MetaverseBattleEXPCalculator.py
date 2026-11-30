@@ -98,18 +98,27 @@ class RedShadow(EXPCalculator):
         EXP_GAINED = self._RED_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
 
+    # Getter
     def get_red_shadow_ambushed_EXP(self):
-        return self._RED_SHADOW_AMBUSHED
+        return self._RED_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
 
     # Normal
     def calculate_red_shadow_normal(self): 
         EXP_GAINED = self._RED_SHADOW_NORMAL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
 
+    # Getter
+    def get_red_shadow_normal_EXP(self):
+        return self._RED_SHADOW_NORMAL * self._EXP_MULTIPLIER
+
     # Ambushing
     def calculate_red_shadow_ambushing(self): 
         EXP_GAINED = self._RED_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+
+    # Getter
+    def get_red_shadow_ambushing_EXP(self):
+        return 
 
 
 class YellowShadow(EXPCalculator):
@@ -118,15 +127,24 @@ class YellowShadow(EXPCalculator):
         EXP_GAINED = self._YELLOW_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
 
+    def get_yellow_shadow_ambushed_EXP(self):
+        return 
+
     # Normal
     def calculate_yellow_shadow_normal(self): 
         EXP_GAINED = self._YELLOW_SHADOW_NORMAL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
 
+    def get_yellow_shadow_EXP(self):
+        return 
+
     # Ambushing
     def calculate_yellow_shadow_ambushing(self): 
         EXP_GAINED = self._YELLOW_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+
+    def get_yellow_shadow_EXP(self):
+        return 
 
 
 class BlueShadow(EXPCalculator):
@@ -286,117 +304,167 @@ while battle_choice in valid_options:
     if battle_choice == valid_options[0]: 
         # Call fuction here
         example_phantom_thief.calculate_red_shadow_ambushed()
-        print(f"{example_phantom_thief._name} ambushed a Red Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} ambushed a Red Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
     # 2. Yellow Shadow Ambushed
     elif battle_choice == valid_options[1]: 
         # Call fuction here
         example_phantom_thief.calculate_yellow_shadow_ambushed()
-        print(f"{example_phantom_thief._name} ambushed a Yellow Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} ambushed a Yellow Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
     #   3. Blue Shadow Ambushed
     elif battle_choice == valid_options[2]: 
         # Call fuction here
         example_phantom_thief.calculate_blue_shadow_ambushed
-        print(f"{example_phantom_thief._name} ambushed a Blue Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} ambushed a Blue Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     #   4. Red Shadow Normal
     elif battle_choice == valid_options[3]: 
         # Call fuction here
         example_phantom_thief.calculate_red_shadow_normal()
-        print(f"{example_phantom_thief._name} started a normal encounter with a Red Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} started a normal encounter with a Red Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 5. Yellow Shadow Normal
     elif battle_choice == valid_options[4]: 
         # Call fuction here
         example_phantom_thief.calculate_yellow_shadow_normal()
-        print(f"{example_phantom_thief._name} started a normal encounter with a Yellow Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} started a normal encounter with a Yellow Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 6. Blue Shadow Normal
     elif battle_choice == valid_options[5]: 
         # Call fuction here
         example_phantom_thief.calculate_blue_shadow_normal()
-        print(f"{example_phantom_thief._name} started a normal encounter with a Blue Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} started a normal encounter with a Blue Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 7. Red Shadow Ambushing
     elif battle_choice == valid_options[6]: 
         # Call function here 
         example_phantom_thief.calculate_red_shadow_ambushing()
-        print(f"{example_phantom_thief._name} was ambushed by a Red Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} was ambushed by a Red Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 8. Yellow Shadow Ambushing
     elif battle_choice == valid_options[7]: 
         # Call function here 
         example_phantom_thief.calculate_yellow_shadow_ambushing()
-        print(f"{example_phantom_thief._name} was ambushed by a Yellow Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} was ambushed by a Yellow Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
         
     # 9. Blue Shadow Ambushing
     elif battle_choice == valid_options[8]: 
         # Call function here 
         example_phantom_thief.calculate_blue_shadow_ambushing()
-        print(f"{example_phantom_thief._name} was ambushed by a Blue Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} was ambushed by a Blue Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 10. Red Shadow All-Out Attack
     elif battle_choice == valid_options[9]: 
         # Call function here 
         example_phantom_thief._RED_SHADOW_ALL_OUT_ATTACK
-        print(f"{example_phantom_thief._name} All-Out Attacked a Red Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} All-Out Attacked a Red Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 11. Yellow Shadow All-Out Attack
     elif battle_choice == valid_options[10]: 
         # Call function here 
         example_phantom_thief.calculate_yellow_shadow_all_out_attack()
-        print(f"{example_phantom_thief._name} All-Out Attacked a Yellow Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} All-Out Attacked a Yellow Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 12. Blue Shadow All-Out Attack
     elif battle_choice == valid_options[11]: 
         # Call function here 
         example_phantom_thief.calculate_blue_shadow_all_out_attack()
-        print(f"{example_phantom_thief._name} All-Out Attacked a Blue Shadow.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} All-Out Attacked a Blue Shadow (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 13. Severe Persona Skill
     elif battle_choice == valid_options[12]: 
         # Call function here 
         example_phantom_thief.calculate_severe_persona_skill()
-        print(f"{example_phantom_thief._name} used a Severe Persona skill.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} used a Severe Persona skill (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 14. Heavy Persona Skill
     elif battle_choice == valid_options[13]: 
         # Call function here 
         example_phantom_thief.calculate_heavy_persona_skill()
-        print(f"{example_phantom_thief._name} used a Heavy Persona skill.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} used a Heavy Persona skill (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 15. Medium Persona Skill
     elif battle_choice == valid_options[14]: 
         # Call function here 
         example_phantom_thief.calculate_medium_persona_skill()
-        print(f"{example_phantom_thief._name} used a Medium Persona skill.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} used a Medium Persona skill (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 16. Light Persona Skill Used
     elif battle_choice == valid_options[15]: 
         # Call function here 
         example_phantom_thief.calculate_light_persona_skill()
-        print(f"{example_phantom_thief._name} used a Light Persona skill.")
+        print("-----------------------------------------------------------------")
+        print(f"{example_phantom_thief._name} used a Light Persona skill (+ EXP)")
+        print("-----------------------------------------------------------------")
+
 
 
     # 17. View Current EXP
     # Returns and displays the total EXP gained
     elif battle_choice == valid_options[16]:
         total_EXP = sum(example_phantom_thief.get_EXP_total())
-        print()
-        print(f"\nEXP gained: {total_EXP}")
+        print("-----------------------------------------------------------------")
+        print(f"EXP gained: {total_EXP}")
+        print("-----------------------------------------------------------------")
+
 
     # 18. Quit
     # Break the loop and exit the program if chosen
