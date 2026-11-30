@@ -97,7 +97,6 @@ class RedShadow(EXPCalculator):
     def calculate_red_shadow_ambushed(self): 
         EXP_GAINED = self._RED_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
-
     # Getter
     def get_red_shadow_ambushed_EXP(self):
         return self._RED_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
@@ -106,7 +105,6 @@ class RedShadow(EXPCalculator):
     def calculate_red_shadow_normal(self): 
         EXP_GAINED = self._RED_SHADOW_NORMAL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
-
     # Getter
     def get_red_shadow_normal_EXP(self):
         return self._RED_SHADOW_NORMAL * self._EXP_MULTIPLIER
@@ -115,10 +113,9 @@ class RedShadow(EXPCalculator):
     def calculate_red_shadow_ambushing(self): 
         EXP_GAINED = self._RED_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
-
     # Getter
     def get_red_shadow_ambushing_EXP(self):
-        return 
+        return self._RED_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
 
 
 class YellowShadow(EXPCalculator):
@@ -126,25 +123,25 @@ class YellowShadow(EXPCalculator):
     def calculate_yellow_shadow_ambushed(self): 
         EXP_GAINED = self._YELLOW_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
-
+    # Getter
     def get_yellow_shadow_ambushed_EXP(self):
-        return 
+        return self._YELLOW_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
 
     # Normal
     def calculate_yellow_shadow_normal(self): 
         EXP_GAINED = self._YELLOW_SHADOW_NORMAL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
-
-    def get_yellow_shadow_EXP(self):
-        return 
+    # Getter
+    def get_yellow_shadow_normal_EXP(self):
+        return self._YELLOW_SHADOW_NORMAL * self._EXP_MULTIPLIER
 
     # Ambushing
     def calculate_yellow_shadow_ambushing(self): 
         EXP_GAINED = self._YELLOW_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
-
-    def get_yellow_shadow_EXP(self):
-        return 
+    # Getter
+    def get_yellow_shadow_ambushing_EXP(self):
+        return self._YELLOW_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
 
 
 class BlueShadow(EXPCalculator):
@@ -152,14 +149,25 @@ class BlueShadow(EXPCalculator):
     def calculate_blue_shadow_ambushed(self): 
         EXP_GAINED = self._BLUE_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_blue_shadow_ambushed_EXP(self):
+        return self._BLUE_SHADOW_AMBUSHED * self._EXP_MULTIPLIER
+    
     # Normal
     def calculate_blue_shadow_normal(self): 
         EXP_GAINED = self._BLUE_SHADOW_NORMAL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_blue_shadow_normal_EXP(self):
+        return self._BLUE_SHADOW_NORMAL * self._EXP_MULTIPLIER
+    
     # Ambushing
     def calculate_blue_shadow_ambushing(self): 
         EXP_GAINED = self._BLUE_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_blue_shadow_ambushing_EXP(self):
+        self._BLUE_SHADOW_AMBUSHING * self._EXP_MULTIPLIER
 
 
 class AllOutAttackOptions(EXPCalculator):
@@ -167,14 +175,26 @@ class AllOutAttackOptions(EXPCalculator):
     def calculate_red_shadow_all_out_attack(self):
         EXP_GAINED = self._RED_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_red_shadow_all_out_attack_EXP(self):
+        return self._RED_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
+
     # Yellow Shadow All-Out Attack
     def calculate_yellow_shadow_all_out_attack(self): 
         EXP_GAINED = self._YELLOW_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_yellow_shadow_all_out_attack_EXP(self):
+        return self._YELLOW_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
+
+    # Blue Shadow All-Out Attack
     def calculate_blue_shadow_all_out_attack(self): 
         # Blue Shadow All-Out Attack
         EXP_GAINED = self._BLUE_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_blue_shadow_all_out_attack_EXP(self):
+        return self._BLUE_SHADOW_ALL_OUT_ATTACK * self._EXP_MULTIPLIER
 
     
 class PersonaSkill(EXPCalculator):
@@ -182,18 +202,33 @@ class PersonaSkill(EXPCalculator):
     def calculate_severe_persona_skill(self): 
         EXP_GAINED = self._SEVERE_PERSONA_SKILL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_severe_persona_skill_EXP(self):
+        return self._SEVERE_PERSONA_SKILL * self._EXP_MULTIPLIER
+    
     # Heavy
     def calculate_heavy_persona_skill(self): 
         EXP_GAINED = self._HEAVY_PERSONA_SKILL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_heavy_persona_skill_EXP(self):
+        return self._HEAVY_PERSONA_SKILL * self._EXP_MULTIPLIER
+
     # Medium
     def calculate_medium_persona_skill(self): 
         EXP_GAINED = self._MEDIUM_PERSONA_SKILL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_medium_persona_skill_EXP(self):
+        return self._MEDIUM_PERSONA_SKILL * self._EXP_MULTIPLIER
+    
     # Light 
     def calculate_light_persona_skill(self): 
         EXP_GAINED = self._LIGHT_PERSONA_SKILL * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_light_persona_skill_EXP(self):
+        return self._LIGHT_PERSONA_SKILL * self._EXP_MULTIPLIER
 
 
 class MiniBoss(EXPCalculator):
@@ -201,6 +236,9 @@ class MiniBoss(EXPCalculator):
     def calculate_mini_boss(self):
         EXP_GAINED = self._MINI_BOSS * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_mini_boss_EXP(self):
+        self._MINI_BOSS * self._EXP_MULTIPLIER
 
     
 class Boss(EXPCalculator):
@@ -208,6 +246,10 @@ class Boss(EXPCalculator):
     def calculate_boss(self):
         EXP_GAINED = self._BOSS * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_boss_EXP(self):
+        return self._BOSS * self._EXP_MULTIPLIER
+
 
     
 class BattleOptions(EXPCalculator):
@@ -215,28 +257,51 @@ class BattleOptions(EXPCalculator):
     def calculate_attack( self):
         EXP_GAINED = self._ATTACK * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_attack_EXP(self):
+        return self._ATTACK * self._EXP_MULTIPLIER
+    
     # Gun
     def calculate_gun(self):
         EXP_GAINED = self._GUN * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_gun_EXP(self):
+        return self._GUN * self._EXP_MULTIPLIER
+    
     # Item
     def calculate_item(self):
         EXP_GAINED = self._ITEM * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_item_EXP(self):
+        return self._ITEM * self._EXP_MULTIPLIER
+    
     # Guard
     def calculate_guard(self):
         EXP_GAINED = self._GUARD * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_guard_EXP(self):
+        return self._GUARD * self._EXP_MULTIPLIER
+    
     # Tactics
     def calculate_tactics(self):
         EXP_GAINED = self._TACTICS * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_tactics_EXP(self):
+        return self._TACTICS * self._EXP_MULTIPLIER
 
 
 class ArcanaBoost(EXPCalculator):
+    # Arcana Boost Activity
     def calculate_arcana_boost_activity(self):
         EXP_GAINED = self._ARCANA_BOOST_ACTIVITY * self._EXP_MULTIPLIER
         self._EXP_multipliers.append(EXP_GAINED) 
+    # Getter
+    def get_arcana_boost_activity_EXP(self):
+        return
 
 
 class EXPMenu(RedShadow, YellowShadow, BlueShadow, AllOutAttackOptions, PersonaSkill, MiniBoss, Boss, BattleOptions, ArcanaBoost):
@@ -303,25 +368,27 @@ while battle_choice in valid_options:
     #   1. Red Shadow Ambushed
     if battle_choice == valid_options[0]: 
         # Call fuction here
+        EXP = example_phantom_thief.get_red_shadow_ambushed_EXP()
         example_phantom_thief.calculate_red_shadow_ambushed()
         print("-----------------------------------------------------------------")
-        print(f"{example_phantom_thief._name} ambushed a Red Shadow (+ EXP)")
+        print(f"{example_phantom_thief._name} ambushed a Red Shadow | +{EXP} EXP")
         print("-----------------------------------------------------------------")
 
 
     # 2. Yellow Shadow Ambushed
     elif battle_choice == valid_options[1]: 
         # Call fuction here
+        EXP = example_phantom_thief.get_yellow_shadow_ambushed_EXP()
         example_phantom_thief.calculate_yellow_shadow_ambushed()
         print("-----------------------------------------------------------------")
-        print(f"{example_phantom_thief._name} ambushed a Yellow Shadow (+ EXP)")
+        print(f"{example_phantom_thief._name} ambushed a Yellow Shadow (+{EXP} EXP)")
         print("-----------------------------------------------------------------")
 
 
     #   3. Blue Shadow Ambushed
     elif battle_choice == valid_options[2]: 
         # Call fuction here
-        example_phantom_thief.calculate_blue_shadow_ambushed
+        example_phantom_thief.calculate_blue_shadow_ambushed()
         print("-----------------------------------------------------------------")
         print(f"{example_phantom_thief._name} ambushed a Blue Shadow (+ EXP)")
         print("-----------------------------------------------------------------")
