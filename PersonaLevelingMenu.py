@@ -138,4 +138,9 @@ def get_phantom_level():
     #print(f"Level: {}")
     #print(f": {}")
     
+def save_persona_info():
+    with open("PersonaLevels.txt", "w") as file:
+        file.write()
+
+
 get_persona_level()
