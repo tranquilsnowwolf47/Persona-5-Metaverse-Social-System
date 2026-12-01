@@ -103,20 +103,39 @@ level_exp_chart = {1:5,
 
 
 
-name = "Arsene"
+name = "Aoi"
+persona_name = "Arsene"
 current_EXP_value = 0
 next_required_EXP_value = 0
 level = 1
 
 default_exp_format = f"EXP: {current_EXP_value}/{next_required_EXP_value}"
 
-print(f"Name: {name}")
+#print(f"Name: {name}")
 #print(f"Level: ")
-print(f"{default_exp_format}")
+#print(f"{default_exp_format}")
 
-def get_level():
-    level_input = input("Please enter the Persona's level: ")
-    if level_input in level_exp_chart:
-        print(level_exp_chart[level_input])
+def get_persona_level():
+    persona_level_input = int(input("Please enter the Persona's level: "))
+    if persona_level_input in level_exp_chart:
+        level = persona_level_input
+        next_level_exp_requirement = level_exp_chart[level]
 
-get_level()
+    def display_persona_level_info():
+        print("------------------------------------------------------------------")
+        print(f"Persona Name: {persona_name}")
+        print(f"Level: {persona_level_input}")
+        print(f"EXP: {current_EXP_value}/{next_level_exp_requirement}")
+        print("------------------------------------------------------------------")
+
+    display_persona_level_info()
+
+def get_phantom_level():
+    pass
+    #phantom_level_input = int(input())
+
+    #print("Name:")
+    #print(f"Level: {}")
+    #print(f": {}")
+    
+get_persona_level()
