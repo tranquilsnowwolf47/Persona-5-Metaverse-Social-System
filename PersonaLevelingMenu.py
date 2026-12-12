@@ -1,5 +1,6 @@
 # Lvl 1 <5 EXP
-
+# use int division and modulo for level ups
+# for loops too
 
 
 level_1_EXP_req = 5
