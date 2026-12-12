@@ -117,10 +117,14 @@ default_exp_format = f"EXP: {current_EXP_value}/{next_required_EXP_value}"
 
 def get_persona_level():
     persona_level_input = int(input("Please enter the Persona's level: "))
+    persona_EXP_input = int(input("Please enter the current EXP value for the current level: "))
     if persona_level_input in level_exp_chart:
         level = persona_level_input
         next_level_exp_requirement = level_exp_chart[level]
-
+    if persona_EXP_input < 0:
+        print("A negative EXP value is not valid")
+    elif persona_EXP_input > 0:
+        current_EXP_value = persona_EXP_input
     def display_persona_level_info():
         print("------------------------------------------------------------------")
         print(f"Persona Name: {persona_name}")
