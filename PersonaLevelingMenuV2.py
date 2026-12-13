@@ -1,5 +1,5 @@
 class PersonaLevelingMenu:
-    def __init__(self, persona_name, persona_level, current_EXP, EXP_to_next_level, ):
+    def __init__(self, persona_name="", persona_level=0, current_EXP=0, EXP_to_next_level=0):
         self.persona_name = persona_name
         self.__persona_level = persona_level
         self.__current_EXP = current_EXP
@@ -123,15 +123,36 @@ class PersonaLevelingMenu:
     # Setters
     # ----------------------------------------
     def set_persona_name(self):
-        if self
+        try:
+            persona_name_input = input("Please enter the name of the Persona: ")
+            if persona_name_input != "":
+                self.persona_name = persona_name_input
+        except ValueError:
+            print("Please enter a valid string.")
+
+    # Setter for the current EXP value
+    # If the user enters a number less than 0 then refuse input
+    # If the user enters a valid number, then set the current EXP 
+    def set_current_EXP(self):
+        persona_EXP_input = int(input("Please enter the current EXP value for the current level: "))
+        if persona_EXP_input > 0:
+            persona_EXP_input = self.__current_EXP
+        else:
+            print("A negative EXP value is not valid")
 
     
 
 class PhantomThiefLevlingMenu(PersonaLevelingMenu):
-    def __init__(self, name, current_EXP, EXP_to_next_level, level):
+    def __init__(self, name="",  level=0, current_EXP=0, EXP_to_next_level=0):
         self.__name = name
+        self.__level = level
         self.__current_EXP = current_EXP
         self.__EXP_to_next_levl = EXP_to_next_level
-        self.__level = level
+       
+# Function call to set the name
+example_persona = PersonaLevelingMenu()
+example_persona.set_persona_name()
+print(example_persona.get_persona_name())
 
+# Function call to set the level
     
