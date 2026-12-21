@@ -119,6 +119,8 @@ class PersonaLevelingMenu:
     # Persona EXP to next level getter
     def get_EXP_to_next_level(self):
         return self.__EXP_to_next_levl
+   def get_persona_info():
+
 
     # Setters
     # ----------------------------------------
