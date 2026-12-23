@@ -110,37 +110,75 @@ class PersonaLevelingMenu:
     # Persona name getter
     def get_persona_name(self):
         return self.persona_name
+    
     # Persona level getter
     def get_persona_level(self):
         return self.__persona_level
+    
     # Persona current EXP getter
     def get_current_EXP(self):
         return self.__current_EXP
+    
     # Persona EXP to next level getter
     def get_EXP_to_next_level(self):
         return self.__EXP_to_next_levl
-   def get_persona_info():
+    
+    # Returns the full data of the Persona
+    def get_persona_info(self):
+        return f"""------------------------------------------------------------------
+        Name: {self.get_persona_name()}
+        Level: {self.get_persona_level()}
+        EXP: {self.get_current_EXP()}/{self.get_EXP_to_next_level}
+                ------------------------------------------------------------------"""
 
 
     # Setters
     # ----------------------------------------
     def set_persona_name(self):
         try:
+            # Get the name of the Persona from user input
             persona_name_input = input("Please enter the name of the Persona: ")
-            if persona_name_input != "":
+            # If the user enters an empty string, then raise an exception
+            if persona_name_input == "":
+                raise ValueError("Error-- you cannot enter an empty string. Please try again.")
+            # If there's no discrepancies than set the Persona name to the user's input
+            else:
+                # Sets the Persona name to the user input 
                 self.persona_name = persona_name_input
         except ValueError:
-            print("Please enter a valid string.")
+            print("Error-- please enter a valid string.")
+
+    # Setter for the current Persona level
+    def set_persona_level(self):
+        try:
+            # Get the Persona's level from user input
+            persona_level_input = int(input("Please enter the Persona's level: "))
+            # If the user entered a number that isn't 1-99,
+            if persona_level_input not in PersonaLevelingMenu.level_exp_chart:
+                raise ValueError("Error-- you did not enter a valid number. Please try again.")
+            else:
+                # Set the level to the user input
+                self.__level = persona_level_input
+                next_level_exp_requirement = PersonaLevelingMenu.level_exp_chart[self.__level]
+                self.__EXP_to_next_levl = next_level_exp_requirement
+        except ValueError:
+            print("Error-- you did not enter a valid number. Please try again.")
 
     # Setter for the current EXP value
     # If the user enters a number less than 0 then refuse input
     # If the user enters a valid number, then set the current EXP 
     def set_current_EXP(self):
-        persona_EXP_input = int(input("Please enter the current EXP value for the current level: "))
-        if persona_EXP_input > 0:
-            persona_EXP_input = self.__current_EXP
-        else:
-            print("A negative EXP value is not valid")
+        try:
+            persona_EXP_input = int(input("Please enter the current EXP value for the current level: "))
+            # If the user enters a negative number, raise an exception
+            if persona_EXP_input < 0:
+                print("A negative EXP value is not valid")
+            # If there's no discrepancies then set the current EXP value of the Persona to the user's input
+            else:
+                persona_EXP_input = self.__current_EXP
+        except ValueError:
+            print("Error-- please enter a valid number.")
+                
 
     
 
