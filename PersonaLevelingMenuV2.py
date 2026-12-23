@@ -148,7 +148,7 @@ class PersonaLevelingMenu:
         except ValueError:
             print("Error-- please enter a valid string.")
 
-    # Setter for the current Persona level
+    # Setter for the current Persona level and EXP to next requirement
     def set_persona_level(self):
         try:
             # Get the Persona's level from user input
@@ -159,7 +159,9 @@ class PersonaLevelingMenu:
             else:
                 # Set the level to the user input
                 self.__level = persona_level_input
+                # Create a variable of the next level EXP value based on the value of the key from user input
                 next_level_exp_requirement = PersonaLevelingMenu.level_exp_chart[self.__level]
+                # Set next level EXP requirement based on the input to the constructor attribute
                 self.__EXP_to_next_levl = next_level_exp_requirement
         except ValueError:
             print("Error-- you did not enter a valid number. Please try again.")
@@ -189,10 +191,3 @@ class PhantomThiefLevlingMenu(PersonaLevelingMenu):
         self.__current_EXP = current_EXP
         self.__EXP_to_next_levl = EXP_to_next_level
        
-# Function call to set the name
-example_persona = PersonaLevelingMenu()
-example_persona.set_persona_name()
-print(example_persona.get_persona_name())
-
-# Function call to set the level
-    
